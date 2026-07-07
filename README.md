@@ -4,7 +4,7 @@ Project για το μάθημα **Αλληλεπίδραση Ανθρώπου-�
 
 ## Περιγραφή
 
-[1-2 προτάσεις: τι κάνει η εφαρμογή, ποιο πρόβλημα λύνει, σε ποια πλατφόρμα στοχεύει]
+Skilltrade a skill exchange platform that works without money exchange
 
 ## 🔗 Figma Prototype
 
