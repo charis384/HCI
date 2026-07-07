@@ -16,9 +16,9 @@ Skilltrade a skill exchange platform that works without money exchange
 
 | Φάση | Περιγραφή | Παραδοτέο |
 |------|-----------|-----------|
-| Άσκηση 1 | Ανάλυση Απαιτήσεων (Personas, Requirements, User Stories) | [`docs/exercise-1.pdf`](docs/exercise-1.pdf) |
-| Άσκηση 2 | Low-Fidelity Prototype (Wireframes, Navigation Flow) | [`docs/exercise-2f`](docs/exercise-2.pdf) |
-| Άσκηση 3 | High-Fidelity Prototype στο Figma (Design System, Interactive Prototype) | [`docs/exercise-3`](docs/exercise-3.pdf) |
+| Άσκηση 1 | Ανάλυση Απαιτήσεων (Personas, Requirements, User Stories) | [`docs/Exercise-1.pdf`](docs/Exercise-1.pdf) |
+| Άσκηση 2 | Low-Fidelity Prototype (Wireframes, Navigation Flow) | [`docs/Exercise-2f`](docs/Exercise-2.pdf) |
+| Άσκηση 3 | High-Fidelity Prototype στο Figma (Design System, Interactive Prototype) | [`docs/Exercise-3`](docs/Exercise-3.pdf) |
 
 ## 🎨 Screenshots
 
