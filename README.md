@@ -8,7 +8,7 @@ Project για το μάθημα **Αλληλεπίδραση Ανθρώπου-�
 
 ## 🔗 Figma Prototype
 
-[Live link εδώ — view & comment access]
+[[Live link εδώ](https://www.figma.com/files/team/1636344630743819964/project/600970954?fuid=1636344629142890904) — view & comment access]
 
 ## 📁 Δομή Project
 
@@ -16,9 +16,9 @@ Project για το μάθημα **Αλληλεπίδραση Ανθρώπου-�
 
 | Φάση | Περιγραφή | Παραδοτέο |
 |------|-----------|-----------|
-| Άσκηση 1 | Ανάλυση Απαιτήσεων (Personas, Requirements, User Stories) | [`docs/exercise-1-requirements.pdf`](docs/exercise-1-requirements.pdf) |
-| Άσκηση 2 | Low-Fidelity Prototype (Wireframes, Navigation Flow) | [`docs/exercise-2-lowfi-prototype.pdf`](docs/exercise-2-lowfi-prototype.pdf) |
-| Άσκηση 3 | High-Fidelity Prototype στο Figma (Design System, Interactive Prototype) | [`docs/exercise-3-hifi-documentation.pdf`](docs/exercise-3-hifi-documentation.pdf) |
+| Άσκηση 1 | Ανάλυση Απαιτήσεων (Personas, Requirements, User Stories) | [`docs/exercise-1-requirements.pdf`](docs/exercise-1.pdf) |
+| Άσκηση 2 | Low-Fidelity Prototype (Wireframes, Navigation Flow) | [`docs/exercise-2-lowfi-prototype.pdf`](docs/exercise-2.pdf) |
+| Άσκηση 3 | High-Fidelity Prototype στο Figma (Design System, Interactive Prototype) | [`docs/exercise-3-hifi-documentation.pdf`](docs/exercise-3.pdf) |
 
 ## 🎨 Screenshots
 
@@ -40,4 +40,4 @@ Project για το μάθημα **Αλληλεπίδραση Ανθρώπου-�
 
 ## 👤 Συγγραφέας
 
-[Ονοματεπώνυμο] — ΑΜ: [...]
+[Theocharis Exizidis]
