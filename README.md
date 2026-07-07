@@ -26,7 +26,7 @@ Project για το μάθημα **Αλληλεπίδραση Ανθρώπου-�
 ![wireframe placeholder](screenshots/wireframes/screen-1.png)
 
 ### High-Fidelity Design
-![hifi placeholder](screenshots/hifi/screen-1.png)
+![hifi placeholder](screenshots/hifi/screen-2.png)
 
 ## 🛠 Design System
 
