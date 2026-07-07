@@ -8,7 +8,8 @@ Skilltrade a skill exchange platform that works without money exchange
 
 ## 🔗 Figma Prototype
 
-[Live link εδώ](https://www.figma.com/files/team/1636344630743819964/project/600970954?fuid=1636344629142890904) — view & comment access
+- [File 1 – Wireframes / Design System](https://www.figma.com/design/EChSZLBBD4yaGhs8Cxura1/skilltrade?t=tB6n1DamRhHuzTeZ-1)
+- [File 2 – High-Fidelity Screens](https://www.figma.com/design/kzyjP5QZElqartv7gruzXN/exercise-3?t=tB6n1DamRhHuzTeZ-1)
 
 ## 📁 Δομή Project
 
